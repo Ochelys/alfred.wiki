@@ -23,6 +23,8 @@ Schéma de partition :
 * 3 primary swap swap 512 MB
 * 4 primary ext4 /backups 500000 MB
 
+La partition `/backups` servira pour déposer les sauvegardes de Backup-manager.
+
 Options :
 * Hostname : alfred
 * Cocher "Utilisez le noyau de la distribution"
@@ -46,7 +48,7 @@ $ update-locale LC_ALL="en_US.UTF-8"
 ```
 
 Se déconnecter du serveur.  
-SUr votre poste, [générer une clé SSH](http://pkoin.github.io/2014/06/26/arretez-d-utiliser-la-meme-cle-ssh-privee-partout.html) pour vous connecter à l'utilisateur `alfred`.
+Sur votre poste, [générer une clé SSH](http://pkoin.github.io/2014/06/26/arretez-d-utiliser-la-meme-cle-ssh-privee-partout.html) pour vous connecter à l'utilisateur `alfred`.
 Ajouter cette clé à l'utilisateur `alfred` depuis votre poste grâce à la commande `ssh-copy-id`.
 
 ## Provisionnement du serveur
