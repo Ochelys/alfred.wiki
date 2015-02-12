@@ -23,7 +23,7 @@ Schéma de partition :
 * 3 primary swap swap 512 MB
 * 4 primary ext4 /backups 500000 MB
 
-La partition `/backups` servira pour déposer les sauvegardes de Backup-manager.
+_La partition `/backups` servira pour déposer les sauvegardes de Backup-manager._
 
 Options :
 * Hostname : alfred
