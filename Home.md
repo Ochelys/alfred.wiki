@@ -1,1 +1,1 @@
-* [[Installer-Alfred-sur-une-instance-Kimsufi]]
+* [[Installer Alfred sur une instance Kimsufi]]
