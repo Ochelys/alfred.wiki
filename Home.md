@@ -1,1 +1,1 @@
-Welcome to the alfred wiki!
+* [[Installer-Alfred-sur-une-instance-Kimsufi]]
